@@ -115,6 +115,7 @@ def schedule(lang='en'):
 
 # If you have a "dashboard" page:
 @app.route('/<lang>/dashboard')
+@app.route('/dashboard', defaults={'lang': 'en'})
 def dashboard(lang='en'):
     """Dashboard page example."""
     if lang not in ['en', 'de']:
